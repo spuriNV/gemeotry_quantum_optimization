@@ -1,0 +1,38 @@
+[
+  {
+    "molecule": "H2",
+    "classical_runtime": 2.083414077758789,
+    "bayes_runtime": 1.3158297538757324,
+    "classical_bond": 1.369,
+    "bayes_bond": 1.4044692723559953,
+    "classical_energy": -1.137211443666145,
+    "bayes_energy": -1.1372511180045501,
+    "total_evaluations": 27,
+    "cache_hit_rate": 100.0,
+    "warm_start_usage": 27
+  },
+  {
+    "molecule": "HF",
+    "classical_runtime": 463.15105414390564,
+    "bayes_runtime": 253.61566996574402,
+    "classical_bond": 1.3,
+    "bayes_bond": 1.3,
+    "classical_energy": -98.41762651494844,
+    "bayes_energy": -98.41762651494844,
+    "total_evaluations": 22,
+    "cache_hit_rate": 100.0,
+    "warm_start_usage": 22
+  },
+  {
+    "molecule": "LiH",
+    "classical_runtime": 1734.144849061966,
+    "bayes_runtime": 3377.2622039318085,
+    "classical_bond": 2.0,
+    "bayes_bond": 2.0,
+    "classical_energy": -7.810432155883483,
+    "bayes_energy": -7.810432155883483,
+    "total_evaluations": 21,
+    "cache_hit_rate": 100.0,
+    "warm_start_usage": 21
+  }
+]
